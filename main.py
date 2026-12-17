@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "Everyone calm down, nobody is winning this argument and we all know it."
+LINE = "Official ruling: whoever sends the next message loses, and the loser hosts dinner. Choose wisely."
 
 
 def main() -> None:
